@@ -28,7 +28,7 @@ Direct Method
 
 GUI Method
 * Install [GitHub Desktop](https://desktop.github.com/download/)
-* Search for iShootdown/py_modplus_open
+* Search for `iShootdown/py_modplus_open`
 * Clone to desired filepath
 
 ## Set Discord bot token
