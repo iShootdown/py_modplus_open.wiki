@@ -36,7 +36,15 @@ GUI Method
 In the folder `py_modplus_open`, open secrets/bot_token.json in editor
 
 Go to https://discord.com/developers/applications
-* Click on `New Application` and name the bot.
+
+You can use either a new or existing Discord bot.
+
+Use an existing Discord bot
+* Click on your existing bot on the bots page
+
+Use a new Discord bot
+* Click on `New Application` and name the bot
+
 * Go to `Installation`
   * Disable `User Install` checkbox
 * Go to `OAuth2`
@@ -50,3 +58,5 @@ Your `secrets/bot_token.json` should look like this
    "discord_token": "(your secret token)"
 }
 ```
+
+Continue onto Usage
