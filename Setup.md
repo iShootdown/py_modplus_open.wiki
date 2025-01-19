@@ -43,9 +43,10 @@ Go to https://discord.com/developers/applications
 > * Disable `Public Client`
 > * Under `Client Secret`, click `Reset Secret`
 > * Copy secret token to bot_token.json under `discord_token: ""` between the `""`
+
+Your `secrets/bot_token.json` should look like this
 ```
 {
 > "discord_token": "(your secret token)"
 }
-
 ```
