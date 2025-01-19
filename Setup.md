@@ -38,11 +38,11 @@ In the folder `py_modplus_open`, open secrets/bot_token.json in editor
 Go to https://discord.com/developers/applications
 * Click on `New Application` and name the bot.
 * Go to `Installation`
-> * Disable `User Install` checkbox
+  * Disable `User Install` checkbox
 * Go to `OAuth2`
-> * Disable `Public Client`
-> * Under `Client Secret`, click `Reset Secret`
-> * Copy secret token to bot_token.json under `discord_token: ""` between the `""`
+  * Disable `Public Client`
+  * Under `Client Secret`, click `Reset Secret`
+  * Copy secret token to bot_token.json under `discord_token: ""` between the `""`
 
 Your `secrets/bot_token.json` should look like this
 ```
