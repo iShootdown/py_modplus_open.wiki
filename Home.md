@@ -1,4 +1,4 @@
-## Welcome to the py_modplus_open wiki!
+Welcome to the py_modplus_open wiki!
 
 Refer to sidebar for guides on using this bot
 
