@@ -20,7 +20,8 @@ Install the latest Python 3.12 onto your machine (DO NOT INSTALL PYTHON 3.13)
 * https://www.python.org/downloads/
 
 Upgrade pip, setuptools and wheel and install certifi in CMD
-* `pip3.12 install --upgrade pip setuptools wheel certifi`
+* Ensure pip correct version, run `pip3 -V` and ensure it shows version `Python 3.12.X`
+* `pip3 install --upgrade pip setuptools wheel certifi`
 
 Direct Method
 * On [homepage](https://github.com/iShootdown/py_modplus_open), click Download to ZIP
@@ -59,4 +60,21 @@ Your `secrets/bot_token.json` should look like this
 }
 ```
 
-Continue onto Usage
+## Create Virutal Environment
+
+The bot uses a seperate virtualenv to keep its packages seperate from global installation
+
+On your terminal/command prompt, navigate to `py_modplus_open` folder on your machine
+
+Run the following commands
+* `pip3 install virtualenv`
+* `python3 -m venv modvenv` (MUST BE NAMED modvenv)
+
+To test if your installation worked, run `source modvenv/bin/activate`
+
+You should see the below in your terminal
+```
+(modvenv) user:~/py_modplus_open$
+```
+
+Continue onto [Usage](https://github.com/iShootdown/py_modplus_open/wiki/Usage)
