@@ -47,6 +47,6 @@ Go to https://discord.com/developers/applications
 Your `secrets/bot_token.json` should look like this
 ```
 {
-> "discord_token": "(your secret token)"
+   "discord_token": "(your secret token)"
 }
 ```
