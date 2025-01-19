@@ -27,7 +27,7 @@ Direct Method
 * Extract ZIP at desired path
 
 GUI Method
-* Install `[GitHub Desktop](https://desktop.github.com/download/)`
+* Install [GitHub Desktop](https://desktop.github.com/download/)
 * Search for iShootdown/py_modplus_open
 * Clone to desired filepath
 
