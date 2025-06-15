@@ -2,11 +2,11 @@
 
 ### No GUI (CLI)
 
-Install the latest Python 3.12 onto your machine (DO NOT INSTALL PYTHON 3.13)
-* Use your Package Manager (apt/brew etc.) or [build from source](https://linuxize.com/post/how-to-install-python-3-9-on-ubuntu-20-04/#installing-python-39-on-ubuntu-from-source) and change Python version to latest 3.12.X
+Install the latest Python 3.13 onto your machine
+* Use your Package Manager (apt/brew etc.) or [build from source](https://linuxize.com/post/how-to-install-python-3-9-on-ubuntu-20-04/#installing-python-39-on-ubuntu-from-source) and change Python version to latest 3.13.X
 
 Upgrade pip, setuptools and wheel and install certifi
-* `pip3.12 install --upgrade pip setuptools wheel certifi`
+* `pip3.13 install --upgrade pip setuptools wheel certifi`
 
 Install git or [GitHub CLI](https://cli.github.com/) using your package manager (macOS brew supported)
 
@@ -16,11 +16,11 @@ Clone this repository into your machine at your desired path
 
 ### GUI
 
-Install the latest Python 3.12 onto your machine (DO NOT INSTALL PYTHON 3.13)
+Install the latest Python 3.13 onto your machine
 * https://www.python.org/downloads/
 
 Upgrade pip, setuptools and wheel and install certifi in CMD
-* Ensure pip correct version, run `pip3 -V` and ensure it shows version `Python 3.12.X`
+* Ensure pip correct version, run `pip3 -V` and ensure it shows version `Python 3.13.X`
 * `pip3 install --upgrade pip setuptools wheel certifi`
 
 Direct Method
@@ -67,10 +67,10 @@ The bot uses a seperate virtualenv to keep its packages seperate from global ins
 On your terminal/command prompt, navigate to `py_modplus_open` folder on your machine
 
 Run the following commands
-* `pip3 install virtualenv`
-* `python3 -m venv modvenv` (MUST BE NAMED modvenv)
+* `pip3.13 install virtualenv`
+* `python3.13 -m venv modvenv` (MUST BE NAMED modvenv)
 
-To test if your installation worked, run `source modvenv/bin/activate`
+To test if your installation worked, run `source ./modvenv/bin/activate`
 
 You should see the below in your terminal
 ```
